@@ -45,7 +45,7 @@ app.add_middleware(
 # -----------------------------
 BASE_DIR = Path(__file__).resolve().parent.parent
 frontend_path = BASE_DIR / "frontend"
-
+# FOND BACKEND CONNECTED
 app.mount("/static", StaticFiles(directory=frontend_path), name="static")
 
 @app.get("/")
